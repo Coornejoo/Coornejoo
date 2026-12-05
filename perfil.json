@@ -1,0 +1,18 @@
+{
+  "usuario": "Coornejoo",
+  "nombre": "José Guadalupe Cornejo Alva",
+  "carrera": "ITIID",
+  "programa": "Ing. en TI e Innovación Digital",
+  "modalidad": "BIS",
+  "institucion": "Universidad Politécnica de Victoria (UPV)",
+  "campus": "TECNOTAM · 23.7294°N 99.0764°W",
+  "ciudad": "Ciudad Victoria, Tamaulipas",
+  "enfoque": "Redes (CCNA) · Ciberseguridad · AWS · IA",
+  "stack": "Python · Rust · JS/React · PostgreSQL · Docker",
+  "cuenta_anterior": "C0RNEJ0",
+  "nota_estado": "migrado desde @C0RNEJ0 (cuenta bloqueada)",
+  "excluir_repos": [
+    "Coornejoo",
+    "C0RNEJ0"
+  ]
+}

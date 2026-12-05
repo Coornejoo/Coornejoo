@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 432" width="980" height="432" role="img" aria-label="jaguar-fetch UPV terminal para Coornejoo">
+  <style>
+    text {
+      font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+    }
+    .cursor {
+      animation: blink 1.05s step-end infinite;
+    }
+    .live-dot {
+      animation: live-pulse 2.2s ease-in-out infinite;
+    }
+    .jaguar-orbit {
+      stroke-dasharray: 85 950;
+      stroke-dashoffset: 1035;
+      animation: trace-orbit 4.8s linear infinite;
+    }
+    .jaguar-eye {
+      animation: eye-glint 3.2s ease-in-out infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes live-pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    @keyframes trace-orbit {
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes eye-glint {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.62; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="win-clip-dark">
+      <rect x="0.5" y="0.5" width="979" height="431" rx="8" />
+    </clipPath>
+    <clipPath id="bar-clip-dark">
+      <rect x="496" y="331" width="450" height="10" rx="3" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#win-clip-dark)">
+    <!-- Fondo terminal -->
+    <rect x="0" y="0" width="980" height="432" fill="#0B090F" />
+
+    <!-- Barra superior de terminal -->
+    <rect x="0" y="0" width="980" height="34" fill="#13101A" />
+    <line x1="0" y1="34" x2="980" y2="34" stroke="#2B2236" stroke-width="1" />
+
+    <!-- Controles sobrios monocromáticos (sin clichés arcoíris) -->
+    <circle cx="22" cy="17" r="4.5" fill="none" stroke="#5E556B" stroke-width="1.4" />
+    <circle cx="38" cy="17" r="4.5" fill="none" stroke="#5E556B" stroke-width="1.4" />
+    <circle cx="54" cy="17" r="4.5" fill="#A855F7" />
+
+    <text x="76" y="21" fill="#8E849C" font-size="11.5" font-weight="600">coornejoo@upv-tecnotam: ~/jaguar-fetch</text>
+
+    <!-- Indicador LIVE -->
+    <circle class="live-dot" cx="848" cy="17" r="3.8" fill="#4ADE80" />
+    <text x="859" y="21" fill="#8E849C" font-size="10.5" font-weight="700" letter-spacing="1.2">LIVE · UPV</text>
+
+    <!-- Línea de comando -->
+    <text x="24" y="60" fill="#C084FC" font-size="13" font-weight="700">❯</text>
+    <text x="40" y="60" fill="#EDE9F2" font-size="13">jaguar-fetch --campus tecnotam --live</text>
+    <rect class="cursor" x="342" y="48.5" width="8" height="14" rx="1" fill="#D4A45A" />
+
+    <!-- Panel izquierdo: Jaguar geométrico UPV -->
+    <g class="jaguar-fill">
+      <!-- Orejas felinas anchas de Jaguar -->
+      <polygon points="116,118 94,90 108,82 144,98" fill="#5E2363" />
+      <polygon points="252,118 274,90 260,82 224,98" fill="#5E2363" />
+      <polygon points="115,113 102,94 112,89 135,102" fill="#241333" />
+      <polygon points="253,113 266,94 256,89 233,102" fill="#241333" />
+
+      <!-- Corona y frente -->
+      <polygon points="144,98 184,86 224,98 212,128 184,138 156,128" fill="#3E1C54" />
+      <polygon points="164,104 184,94 204,104 184,126" fill="#7C3285" />
+
+      <!-- Sienes y pómulos anchos de felino -->
+      <polygon points="116,118 144,98 156,128 136,154 96,148" fill="#5E2363" />
+      <polygon points="252,118 224,98 212,128 232,154 272,148" fill="#5E2363" />
+      <polygon points="96,148 136,154 128,186 80,192" fill="#3E1C54" />
+      <polygon points="272,148 232,154 240,186 288,192" fill="#3E1C54" />
+      <polygon points="80,192 128,186 138,214 106,226" fill="#241333" />
+      <polygon points="288,192 240,186 230,214 262,226" fill="#241333" />
+
+      <!-- Cejas depredadoras -->
+      <polygon points="136,154 156,128 184,138 168,162" fill="#7C3285" />
+      <polygon points="232,154 212,128 184,138 200,162" fill="#7C3285" />
+
+      <!-- Puente nasal -->
+      <polygon points="168,162 184,138 200,162 196,204 184,210 172,204" fill="#3E1C54" />
+      <polygon points="175,164 184,146 193,164 184,200" fill="#5E2363" />
+
+      <!-- Mejillas internas bajo ojos + cierre lateral del hocico -->
+      <polygon points="128,186 168,162 172,204 138,214" fill="#2D2938" />
+      <polygon points="240,186 200,162 196,204 230,214" fill="#2D2938" />
+      <polygon points="106,226 128,186 138,214 112,224" fill="#241333" />
+      <polygon points="262,226 240,186 230,214 256,224" fill="#241333" />
+      <polygon points="126,240 162,244 160,274" fill="#241333" />
+      <polygon points="242,240 206,244 208,274" fill="#241333" />
+
+      <!-- Almohadillas del hocico -->
+      <polygon points="138,214 172,204 174,224 162,244 126,240 112,224" fill="#5E2363" />
+      <polygon points="230,214 196,204 194,224 206,244 242,240 256,224" fill="#5E2363" />
+
+      <!-- Nariz y línea de boca (cierre limpio en modo claro y oscuro) -->
+      <polygon points="162,244 174,222 184,227 194,222 206,244 184,235" fill="#160B1F" />
+      <polygon points="164,204 184,199 204,204 194,222 184,227 174,222" fill="#160B1F" />
+
+      <!-- Mandíbula / mentón angular -->
+      <polygon points="138,242 162,244 184,234 206,244 230,242 208,274 184,284 160,274" fill="#241333" />
+      <polygon points="162,244 184,236 206,244 198,266 184,274 170,266" fill="#3E1C54" />
+
+      <!-- Marcas geométricas de jaguar (rosetas en frente y mejillas) -->
+      <polygon points="184,104 190,112 184,120 178,112" fill="#D4A45A" opacity="0.85" />
+      <polygon points="104,162 118,166 112,175 98,170" fill="#241333" opacity="0.85" />
+      <polygon points="264,162 250,166 256,175 270,170" fill="#241333" opacity="0.85" />
+
+      <!-- Ojos rasgados de Jaguar con brillo dorado -->
+      <polygon points="122,160 162,166 154,180 128,176" fill="#120818" />
+      <polygon points="246,160 206,166 214,180 240,176" fill="#120818" />
+      <polygon class="jaguar-eye" points="130,165 156,169 150,176 133,173" fill="#F5B942" />
+      <polygon class="jaguar-eye" points="238,165 212,169 218,176 235,173" fill="#F5B942" />
+    </g>
+
+    <!-- Trazo vectorial base + pulso luminoso continuo recorriendo el contorno del Jaguar -->
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path stroke="#C084FC" stroke-width="1.35" opacity="0.72" d="M 184,86 L 144,98 L 108,82 L 94,90 L 116,118 L 96,148 L 80,192 L 106,226 L 126,240 L 160,274 L 184,284 L 208,274 L 242,240 L 262,226 L 288,192 L 272,148 L 252,118 L 274,90 L 260,82 L 224,98 Z" />
+      <path class="jaguar-orbit" stroke="#D4A45A" stroke-width="2.2" d="M 184,86 L 144,98 L 108,82 L 94,90 L 116,118 L 96,148 L 80,192 L 106,226 L 126,240 L 160,274 L 184,284 L 208,274 L 242,240 L 262,226 L 288,192 L 272,148 L 252,118 L 274,90 L 260,82 L 224,98 Z" />
+      <path stroke="#C084FC" stroke-width="1" opacity="0.45" d="M 144,98 L 156,128 L 184,138 L 212,128 L 224,98 M 156,128 L 168,162 L 172,204 L 184,210 L 196,204 L 200,162 L 212,128 M 136,154 L 168,162 M 232,154 L 200,162 M 138,214 L 172,204 M 230,214 L 196,204 M 162,244 L 184,234 L 206,244" />
+    </g>
+
+    <!-- Sello institucional bajo el Jaguar -->
+    <text x="184" y="314" text-anchor="middle" fill="#EDE9F2" font-size="13.5" font-weight="700" letter-spacing="4">JAGUARES // UPV</text>
+    <text x="184" y="335" text-anchor="middle" fill="#D4A45A" font-size="10.5" font-weight="600" letter-spacing="0.8">TECNOTAM · 23.7294°N 99.0764°W</text>
+    <text x="184" y="353" text-anchor="middle" fill="#8E849C" font-size="10" letter-spacing="1.8">CIUDAD VICTORIA, TAMAULIPAS</text>
+
+    <!-- Separador vertical punteado -->
+    <line x1="368" y1="78" x2="368" y2="374" stroke="#332842" stroke-width="1" stroke-dasharray="3 4" />
+
+    <!-- Encabezado derecho neofetch -->
+    <text x="390" y="96" fill="#C084FC" font-size="15" font-weight="700">Coornejoo</text>
+    <text x="473.7" y="96" fill="#8E849C" font-size="15">@upv.edu.mx</text>
+    <line x1="390" y1="108" x2="950" y2="108" stroke="#332842" stroke-width="1" />
+
+    <!-- Filas de perfil -->
+    <g class="row" style="animation-delay:0.15s">
+      <text x="390" y="136" fill="#A855F7" font-size="12.5" font-weight="700">user</text>
+      <text x="478" y="136" fill="#5E556B" font-size="12.5">:</text>
+      <text x="496" y="136" fill="#EDE9F2" font-size="12.5">José Guadalupe Cornejo Alva</text>
+    </g>
+    <g class="row" style="animation-delay:0.25s">
+      <text x="390" y="159" fill="#A855F7" font-size="12.5" font-weight="700">school</text>
+      <text x="478" y="159" fill="#5E556B" font-size="12.5">:</text>
+      <text x="496" y="159" fill="#EDE9F2" font-size="12.5">Universidad Politécnica de Victoria (UPV)</text>
+    </g>
+    <g class="row" style="animation-delay:0.35s">
+      <text x="390" y="182" fill="#A855F7" font-size="12.5" font-weight="700">degree</text>
+      <text x="478" y="182" fill="#5E556B" font-size="12.5">:</text>
+      <text x="496" y="182" fill="#D4A45A" font-size="12.5">ITIID · BIS — Ing. en TI e Innovación Digital</text>
+    </g>
+    <g class="row" style="animation-delay:0.45s">
+      <text x="390" y="205" fill="#A855F7" font-size="12.5" font-weight="700">focus</text>
+      <text x="478" y="205" fill="#5E556B" font-size="12.5">:</text>
+      <text x="496" y="205" fill="#EDE9F2" font-size="12.5">Redes (CCNA) · Ciberseguridad · AWS · IA</text>
+    </g>
+    <g class="row" style="animation-delay:0.55s">
+      <text x="390" y="228" fill="#A855F7" font-size="12.5" font-weight="700">stack</text>
+      <text x="478" y="228" fill="#5E556B" font-size="12.5">:</text>
+      <text x="496" y="228" fill="#8E849C" font-size="12.5">Python · Rust · JS/React · PostgreSQL · Docker</text>
+    </g>
+    <g class="row" style="animation-delay:0.65s">
+      <text x="390" y="251" fill="#A855F7" font-size="12.5" font-weight="700">status</text>
+      <text x="478" y="251" fill="#5E556B" font-size="12.5">:</text>
+      <text x="496" y="251" fill="#8E849C" font-size="12.5">migrado desde @C0RNEJ0 (cuenta bloqueada)</text>
+    </g>
+
+    <!-- Separador telemetría en vivo -->
+    <text x="390" y="276" fill="#5E556B" font-size="10.5" font-weight="700" letter-spacing="1.4">── LIVE TELEMETRY (GITHUB ACTIONS)</text>
+    <line x1="654" y1="272.5" x2="950" y2="272.5" stroke="#332842" stroke-width="1" />
+
+    <g class="row" style="animation-delay:0.75s">
+      <text x="390" y="299" fill="#A855F7" font-size="12.5" font-weight="700">repos</text>
+      <text x="478" y="299" fill="#5E556B" font-size="12.5">:</text>
+      <text x="496" y="299" fill="#EDE9F2" font-size="12.5">18 públicos · 13 lenguajes</text>
+    </g>
+
+    <g class="row" style="animation-delay:0.85s">
+      <text x="390" y="320" fill="#A855F7" font-size="12.5" font-weight="700">active</text>
+      <text x="478" y="320" fill="#5E556B" font-size="12.5">:</text>
+      <text x="496" y="320" fill="#D4A45A" font-size="12.5" font-weight="600">Coornejoo/CEREBRO</text>
+    </g>
+
+    <text x="390" y="340" fill="#A855F7" font-size="12.5" font-weight="700">langs</text>
+    <text x="478" y="340" fill="#5E556B" font-size="12.5">:</text>
+    <rect x="496" y="331" width="450" height="10" rx="3" fill="#1E1829" />
+    <g clip-path="url(#bar-clip-dark)">
+      <g class="bar-wrap">
+      <rect class="lang-seg" x="496.0" y="331.0" width="216.1" height="10.0" fill="#6366F1" />
+      <rect class="lang-seg" x="712.1" y="331.0" width="89.8" height="10.0" fill="#D4A45A" />
+      <rect class="lang-seg" x="801.9" y="331.0" width="68.0" height="10.0" fill="#C05621" />
+      <rect class="lang-seg" x="869.9" y="331.0" width="43.1" height="10.0" fill="#7C3AED" />
+      <rect class="lang-seg" x="913.0" y="331.0" width="33.0" height="10.0" fill="#6D7AA8" />
+      </g>
+    </g>
+
+    <!-- Leyenda de lenguajes reales -->
+    <rect x="390.0" y="355" width="8" height="8" rx="1.5" fill="#6366F1" />
+    <text x="402.0" y="363" fill="#8E849C" font-size="11">Lua 42.6%</text>
+    <rect x="479.9" y="355" width="8" height="8" rx="1.5" fill="#D4A45A" />
+    <text x="491.9" y="363" fill="#8E849C" font-size="11">JS 17.7%</text>
+    <rect x="562.7" y="355" width="8" height="8" rx="1.5" fill="#C05621" />
+    <text x="574.7" y="363" fill="#8E849C" font-size="11">HTML 13.4%</text>
+    <rect x="659.7" y="355" width="8" height="8" rx="1.5" fill="#7C3AED" />
+    <text x="671.7" y="363" fill="#8E849C" font-size="11">Python 8.5%</text>
+    <rect x="763.8" y="355" width="8" height="8" rx="1.5" fill="#6D7AA8" />
+    <text x="775.8" y="363" fill="#8E849C" font-size="11">PHP 6.5%</text>
+
+    <!-- Barra inferior: paleta UPV + pulso de red animado (SMIL animateMotion) -->
+    <line x1="0" y1="384" x2="980" y2="384" stroke="#2B2236" stroke-width="1" />
+    <rect x="0" y="385" width="980" height="47" fill="#110E18" />
+
+    <rect x="34" y="400" width="18" height="12" rx="2" fill="#241333" />
+    <rect x="58" y="400" width="18" height="12" rx="2" fill="#3E1C54" />
+    <rect x="82" y="400" width="18" height="12" rx="2" fill="#5E2363" />
+    <rect x="106" y="400" width="18" height="12" rx="2" fill="#7C3285" />
+    <rect x="130" y="400" width="18" height="12" rx="2" fill="#A855F7" />
+    <rect x="154" y="400" width="18" height="12" rx="2" fill="#A97C3E" />
+    <rect x="178" y="400" width="18" height="12" rx="2" fill="#D4A45A" />
+    <rect x="202" y="400" width="18" height="12" rx="2" fill="#64748B" />
+    <text x="234" y="410" fill="#5E556B" font-size="10" font-weight="700" letter-spacing="1.2">UPV · PALETTE</text>
+
+    <!-- Traza de señal de red con paquete viajando en bucle -->
+    <path id="net-trace-dark" d="M 390,406 L 456,406 L 468,396 L 480,416 L 492,400 L 502,406 L 610,406 L 622,394 L 634,418 L 646,399 L 656,406 L 772,406" fill="none" stroke="#4C2863" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+    <circle r="3.2" fill="#F5B942">
+      <animateMotion dur="3.4s" repeatCount="indefinite" path="M 390,406 L 456,406 L 468,396 L 480,416 L 492,400 L 502,406 L 610,406 L 622,394 L 634,418 L 646,399 L 656,406 L 772,406" />
+    </circle>
+
+    <text x="952" y="410" text-anchor="end" fill="#8E849C" font-size="10.5">sync: 2026-12-05 23:45 UTC</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="979" height="431" rx="8" fill="none" stroke="#2B2236" stroke-width="1" />
+</svg>
