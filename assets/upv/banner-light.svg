@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-label="Perfil UPV de José Guadalupe Cornejo Alva">
+  <defs>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="999" height="219" rx="8" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Lienzo editorial -->
+    <rect x="0" y="0" width="1000" height="220" fill="#FAF7F2" />
+
+    <!-- Retícula geométrica sutil de plano académico (sin neón ni ruido) -->
+    <g stroke="#531458" stroke-opacity="0.055" fill="none" stroke-width="1">
+      <line x1="48" y1="22" x2="752" y2="22" />
+      <line x1="48" y1="198" x2="752" y2="198" />
+      <circle cx="870" cy="110" r="126" />
+      <circle cx="870" cy="110" r="158" />
+      <line x1="744" y1="0" x2="744" y2="220" />
+    </g>
+
+    <!-- Lomo institucional izquierdo UPV -->
+    <rect x="0" y="0" width="14" height="220" fill="#531458" />
+    <rect x="20" y="24" width="2" height="172" fill="#A97C3E" />
+
+    <!-- Bloque tipográfico editorial -->
+    <text x="48" y="54" fill="#A97C3E" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2">UNIVERSIDAD POLITÉCNICA DE VICTORIA · CIUDAD VICTORIA, TAMPS.</text>
+
+    <text x="48" y="106" fill="#1C171E" font-family="Georgia, Cambria, 'Times New Roman', Times, serif" font-size="38" font-weight="700" letter-spacing="-0.3">José Guadalupe Cornejo Alva</text>
+
+    <!-- Filete dorado y línea divisoria -->
+    <rect x="48" y="123" width="68" height="2.5" rx="1" fill="#A97C3E" />
+    <line x1="124" y1="124.2" x2="720" y2="124.2" stroke="#DED4C5" stroke-width="1" />
+
+    <!-- Usuario y programa académico -->
+    <text x="48" y="153" fill="#531458" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="600">@Coornejoo  ·  ITIID — Ingeniería en Tecnologías de la Información</text>
+
+    <!-- Áreas de enfoque -->
+    <text x="48" y="180" fill="#5C5160" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Redes Cisco (CCNA) · Ciberseguridad · Cloud AWS · Desarrollo e IA</text>
+
+    <!-- Placa institucional derecha UPV -->
+    <g>
+      <rect x="784" y="34" width="174" height="152" rx="6" fill="#F2ECE2" stroke="#DED4C5" stroke-width="1" />
+      <path d="M 790 34 H 952 A 6 6 0 0 1 958 40 V 66 H 784 V 40 A 6 6 0 0 1 790 34 Z" fill="#531458" />
+      <text x="871" y="54" text-anchor="middle" fill="#FAF7F2" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8">UPV · TAMPS.</text>
+
+      <!-- Monograma UPV -->
+      <text x="871" y="114" text-anchor="middle" fill="#531458" font-family="Georgia, Cambria, 'Times New Roman', serif" font-size="36" font-weight="700" letter-spacing="3">UPV</text>
+
+      <!-- Filete dorado centrado -->
+      <rect x="826" y="126" width="90" height="1.5" rx="0.75" fill="#A97C3E" />
+
+      <!-- Carrera / Modalidad -->
+      <text x="871" y="148" text-anchor="middle" fill="#A97C3E" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">ITIID · BIS</text>
+      <text x="871" y="169" text-anchor="middle" fill="#5C5160" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" font-weight="600" letter-spacing="2">EST. 2006</text>
+    </g>
+  </g>
+
+  <!-- Borde exterior fino -->
+  <rect x="0.5" y="0.5" width="999" height="219" rx="8" fill="none" stroke="#DED4C5" stroke-width="1" />
+</svg>

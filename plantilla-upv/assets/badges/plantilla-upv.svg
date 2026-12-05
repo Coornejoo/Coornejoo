@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 28" width="230" height="28" role="img" aria-label="DISEÑO UPV: Usar plantilla">
+  <defs>
+    <clipPath id="bclip">
+      <rect x="0.5" y="0.5" width="229" height="27" rx="4" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bclip)">
+    <rect x="0" y="0" width="98" height="28" fill="#8E642A" />
+    <rect x="98" y="0" width="2" height="28" fill="#FAF7F2" />
+    <rect x="100" y="0" width="130" height="28" fill="#1C1621" />
+  </g>
+  <rect x="0.5" y="0.5" width="229" height="27" rx="4" fill="none" stroke="#3D2E46" stroke-width="1" />
+  <text x="49.0" y="18" text-anchor="middle" fill="#FAF7F2" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9">DISEÑO UPV</text>
+  <text x="165.0" y="18" text-anchor="middle" fill="#F5EFE6" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">Usar plantilla</text>
+</svg>

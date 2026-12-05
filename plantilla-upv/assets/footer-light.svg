@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 58" width="1000" height="58" role="img" aria-label="Pie institucional Universidad Politécnica de Victoria">
+  <defs>
+    <clipPath id="footer-clip-light">
+      <rect x="0.5" y="0.5" width="999" height="57" rx="6" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footer-clip-light)">
+    <rect x="0" y="0" width="1000" height="58" fill="#FAF7F2" />
+    <rect x="0" y="0" width="10" height="58" fill="#531458" />
+    <rect x="14" y="10" width="2" height="38" fill="#A97C3E" />
+    <rect x="10" y="0" width="990" height="2" fill="#A97C3E" />
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="57" rx="6" fill="none" stroke="#DED4C5" stroke-width="1" />
+  <text x="30" y="34" fill="#5C5160" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="600" letter-spacing="1.6">UNIVERSIDAD POLITÉCNICA DE VICTORIA · TAMAULIPAS, MÉXICO</text>
+  <text x="974" y="34" text-anchor="end" fill="#A97C3E" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600">Diseño Editorial UPV · Plantilla libre para la comunidad</text>
+</svg>
