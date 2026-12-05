@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A2E4D,100:00B4D8&height=210&section=header&text=C0RNEJ0&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Jos%C3%A9%20Guadalupe%20Cornejo%20Alva&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Banner C0RNEJ0" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A2E4D,100:00B4D8&height=210&section=header&text=Coornejoo&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Jos%C3%A9%20Guadalupe%20Cornejo%20Alva&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Banner Coornejoo" />
 </div>
 
 <div align="center">
-  <a href="https://github.com/C0RNEJ0">
+  <a href="https://github.com/Coornejoo">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1100&color=00D4FF&center=true&vCenter=true&width=760&lines=Estudiante+de+ITIID+%C2%B7+Universidad+Polit%C3%A9cnica+de+Victoria+(UPV);Redes+Cisco+(CCNA)+%C2%B7+Ciberseguridad+%C2%B7+Cloud+AWS;Desarrollo+de+Software+%C2%B7+Inteligencia+Artificial+%C2%B7+Datos" alt="Typing SVG" />
   </a>
 </div>
@@ -11,16 +11,22 @@
 <p align="center">
   <img src="https://img.shields.io/badge/UPV-ITIID-0A2E4D?style=for-the-badge&logo=academia&logoColor=00D4FF" alt="UPV ITIID" />
   <img src="https://img.shields.io/badge/Enfoque-Redes%20%7C%20Ciberseguridad%20%7C%20Cloud%20%7C%20IA-0D1117?style=for-the-badge&logo=cisco&logoColor=00D4FF" alt="Enfoque" />
+  <a href="https://github.com/Coornejoo">
+    <img src="https://img.shields.io/badge/GitHub-@Coornejoo-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub Coornejoo" />
+  </a>
   <a href="https://github.com/C0RNEJ0">
-    <img src="https://img.shields.io/badge/GitHub-@C0RNEJ0-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub C0RNEJ0" />
+    <img src="https://img.shields.io/badge/Cuenta%20anterior-@C0RNEJ0-4B5563?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub anterior C0RNEJ0" />
   </a>
 </p>
+
+> [!NOTE]
+> **Migración de cuenta:** Mi cuenta anterior de GitHub ([`https://github.com/C0RNEJ0`](https://github.com/C0RNEJ0)) fue dada de baja/restringida por soporte y ya no me permite realizar configuraciones ni transferencias, por lo que tuve que crear esta nueva cuenta ([`@Coornejoo`](https://github.com/Coornejoo)) con todos mis proyectos y repositorios.
 
 ---
 
 ## 👨‍💻 Sobre mí
 
-Soy **José Guadalupe Cornejo Alva** (`C0RNEJ0`), estudiante de **Ingeniería en Tecnologías de la Información e Innovación Digital (ITIID)** en la **Universidad Politécnica de Victoria (UPV)**.
+Soy **José Guadalupe Cornejo Alva** (`Coornejoo`, antes [`@C0RNEJ0`](https://github.com/C0RNEJ0)), estudiante de **Ingeniería en Tecnologías de la Información e Innovación Digital (ITIID)** en la **Universidad Politécnica de Victoria (UPV)**.
 
 Me enfoco en unir infraestructura y desarrollo de software: diseño y operación de redes, seguridad de endpoints y ciberseguridad, arquitecturas en la nube con **AWS**, bases de datos poliglotas y soluciones con **Inteligencia Artificial** en **Python** y **Rust**.
 
@@ -59,7 +65,7 @@ Me enfoco en unir infraestructura y desarrollo de software: diseño y operación
         </a><br />
         <b>Cisco Verified</b><br />
         <sub>Endpoint Security · Nov 2026</sub><br />
-        <sub><a href="https://www.credly.com/badges/5208a7db-efde-43e3-9e53-da20600cae84">Verificar en Credly</a> · <a href="https://github.com/C0RNEJ0/C0RNEJ0/blob/main/assets/certificates/cisco-endpoint-security.pdf">Certificado PDF</a></sub>
+        <sub><a href="https://www.credly.com/badges/5208a7db-efde-43e3-9e53-da20600cae84">Verificar en Credly</a> · <a href="https://github.com/Coornejoo/Coornejoo/blob/main/assets/certificates/cisco-endpoint-security.pdf">Certificado PDF</a></sub>
       </td>
       <td align="center" width="240">
         <a href="https://www.credly.com/badges/8e2167da-9436-41ba-86b0-41ab4adafe26">
@@ -67,7 +73,7 @@ Me enfoco en unir infraestructura y desarrollo de software: diseño y operación
         </a><br />
         <b>Cisco Verified</b><br />
         <sub>Introduction to Cybersecurity · Oct 2026</sub><br />
-        <sub><a href="https://www.credly.com/badges/8e2167da-9436-41ba-86b0-41ab4adafe26">Verificar en Credly</a> · <a href="https://github.com/C0RNEJ0/C0RNEJ0/blob/main/assets/certificates/cisco-introduction-to-cybersecurity.pdf">Certificado PDF</a></sub>
+        <sub><a href="https://www.credly.com/badges/8e2167da-9436-41ba-86b0-41ab4adafe26">Verificar en Credly</a> · <a href="https://github.com/Coornejoo/Coornejoo/blob/main/assets/certificates/cisco-introduction-to-cybersecurity.pdf">Certificado PDF</a></sub>
       </td>
       <td align="center" width="240">
         <img src="https://images.credly.com/images/8bf3e17f-1982-4539-a1f7-ba85c749407a/blob" width="125" alt="Cisco Learn-A-Thon Participant 2025" /><br />
@@ -115,23 +121,22 @@ Me enfoco en unir infraestructura y desarrollo de software: diseño y operación
 | **Asistente de Voz en Tiempo Real** | Pipeline conversacional de baja latencia con detección neuronal de voz (**Silero VAD** + *barge-in*), conversión vocal (**RVC**) e inferencia con LLMs. | `Python` `Silero VAD` `RVC` `LLM` |
 | **WakuShop** | Aplicación con arquitectura de persistencia poliglota combinando datos relacionales, documentales y caché en memoria desplegada sobre nube **AWS**. | `AWS` `PostgreSQL` `MongoDB` `Redis` |
 
-<!--
-Descomentar cuando Soporte de GitHub quite el flag de la cuenta (api.github.com/users/C0RNEJ0 deje de devolver 404):
-
 ---
 
 ## 📊 Estadísticas de GitHub
 
+<!--
+Descomentar cuando github-readme-stats.vercel.app deje de devolver 503:
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=C0RNEJ0&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00B4D8&text_color=C9D1D9&locale=es" alt="Estadísticas de GitHub de C0RNEJ0" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=C0RNEJ0&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9&locale=es" alt="Lenguajes más usados por C0RNEJ0" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=C0RNEJ0&hide_border=true&background=0D1117&ring=00D4FF&fire=00B4D8&currStreakLabel=00D4FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&locale=es" alt="Racha de GitHub de C0RNEJ0" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Coornejoo&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00B4D8&text_color=C9D1D9&locale=es" alt="Estadísticas de GitHub de Coornejoo" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Coornejoo&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9&locale=es" alt="Lenguajes más usados por Coornejoo" />
 </div>
 -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A2E4D,100:00B4D8&height=100&section=footer" width="100%" alt="Footer C0RNEJ0" />
+  <img src="https://streak-stats.demolab.com?user=Coornejoo&hide_border=true&background=0D1117&ring=00D4FF&fire=00B4D8&currStreakLabel=00D4FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&locale=es" alt="Racha de GitHub de Coornejoo" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A2E4D,100:00B4D8&height=100&section=footer" width="100%" alt="Footer Coornejoo" />
 </div>
