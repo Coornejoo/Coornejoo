@@ -186,13 +186,13 @@
     <g class="row" style="animation-delay:0.75s">
       <text x="390" y="299" fill="#5E2363" font-size="12.5" font-weight="700">repos</text>
       <text x="478" y="299" fill="#7D728A" font-size="12.5">:</text>
-      <text x="496" y="299" fill="#1B1523" font-size="12.5">18 públicos · 13 lenguajes</text>
+      <text x="496" y="299" fill="#1B1523" font-size="12.5">18 públicos · 14 lenguajes</text>
     </g>
 
     <g class="row" style="animation-delay:0.85s">
       <text x="390" y="320" fill="#5E2363" font-size="12.5" font-weight="700">active</text>
       <text x="478" y="320" fill="#7D728A" font-size="12.5">:</text>
-      <text x="496" y="320" fill="#946522" font-size="12.5" font-weight="600">Coornejoo/CEREBRO</text>
+      <text x="496" y="320" fill="#946522" font-size="12.5" font-weight="600">Coornejoo/Mejoramiento-de-myceramium</text>
     </g>
 
     <text x="390" y="340" fill="#5E2363" font-size="12.5" font-weight="700">langs</text>
@@ -200,25 +200,25 @@
     <rect x="496" y="331" width="450" height="10" rx="3" fill="#E3DCEB" />
     <g clip-path="url(#bar-clip-light)">
       <g class="bar-wrap">
-      <rect class="lang-seg" x="496.0" y="331.0" width="216.1" height="10.0" fill="#6366F1" />
-      <rect class="lang-seg" x="712.1" y="331.0" width="89.8" height="10.0" fill="#D4A45A" />
-      <rect class="lang-seg" x="801.9" y="331.0" width="68.0" height="10.0" fill="#C05621" />
-      <rect class="lang-seg" x="869.9" y="331.0" width="43.1" height="10.0" fill="#7C3AED" />
-      <rect class="lang-seg" x="913.0" y="331.0" width="33.0" height="10.0" fill="#6D7AA8" />
+      <rect class="lang-seg" x="496.0" y="331.0" width="201.4" height="10.0" fill="#6366F1" />
+      <rect class="lang-seg" x="697.4" y="331.0" width="83.4" height="10.0" fill="#D4A45A" />
+      <rect class="lang-seg" x="780.8" y="331.0" width="63.2" height="10.0" fill="#C05621" />
+      <rect class="lang-seg" x="844.0" y="331.0" width="62.2" height="10.0" fill="#B45309" />
+      <rect class="lang-seg" x="906.2" y="331.0" width="39.8" height="10.0" fill="#7C3AED" />
       </g>
     </g>
 
     <!-- Leyenda de lenguajes reales -->
     <rect x="390.0" y="355" width="8" height="8" rx="1.5" fill="#6366F1" />
-    <text x="402.0" y="363" fill="#574E63" font-size="11">Lua 42.6%</text>
+    <text x="402.0" y="363" fill="#574E63" font-size="11">Lua 37.9%</text>
     <rect x="479.9" y="355" width="8" height="8" rx="1.5" fill="#D4A45A" />
-    <text x="491.9" y="363" fill="#574E63" font-size="11">JS 17.7%</text>
+    <text x="491.9" y="363" fill="#574E63" font-size="11">JS 15.7%</text>
     <rect x="562.7" y="355" width="8" height="8" rx="1.5" fill="#C05621" />
-    <text x="574.7" y="363" fill="#574E63" font-size="11">HTML 13.4%</text>
-    <rect x="659.7" y="355" width="8" height="8" rx="1.5" fill="#7C3AED" />
-    <text x="671.7" y="363" fill="#574E63" font-size="11">Python 8.5%</text>
-    <rect x="763.8" y="355" width="8" height="8" rx="1.5" fill="#6D7AA8" />
-    <text x="775.8" y="363" fill="#574E63" font-size="11">PHP 6.5%</text>
+    <text x="574.7" y="363" fill="#574E63" font-size="11">HTML 11.9%</text>
+    <rect x="659.7" y="355" width="8" height="8" rx="1.5" fill="#B45309" />
+    <text x="671.7" y="363" fill="#574E63" font-size="11">Rust 11.7%</text>
+    <rect x="756.7" y="355" width="8" height="8" rx="1.5" fill="#7C3AED" />
+    <text x="768.7" y="363" fill="#574E63" font-size="11">Python 7.5%</text>
 
     <!-- Barra inferior: paleta UPV + pulso de red animado (SMIL animateMotion) -->
     <line x1="0" y1="384" x2="980" y2="384" stroke="#D4CADF" stroke-width="1" />
@@ -240,7 +240,7 @@
       <animateMotion dur="3.4s" repeatCount="indefinite" path="M 390,406 L 456,406 L 468,396 L 480,416 L 492,400 L 502,406 L 610,406 L 622,394 L 634,418 L 646,399 L 656,406 L 772,406" />
     </circle>
 
-    <text x="952" y="410" text-anchor="end" fill="#574E63" font-size="10.5">sync: 2026-12-05 23:45 UTC</text>
+    <text x="952" y="410" text-anchor="end" fill="#574E63" font-size="10.5">sync: 2026-12-06 15:07 UTC</text>
   </g>
 
   <rect x="0.5" y="0.5" width="979" height="431" rx="8" fill="none" stroke="#D4CADF" stroke-width="1" />
