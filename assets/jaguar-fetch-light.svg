@@ -240,7 +240,7 @@
       <animateMotion dur="3.4s" repeatCount="indefinite" path="M 390,406 L 456,406 L 468,396 L 480,416 L 492,400 L 502,406 L 610,406 L 622,394 L 634,418 L 646,399 L 656,406 L 772,406" />
     </circle>
 
-    <text x="952" y="410" text-anchor="end" fill="#574E63" font-size="10.5">sync: 2026-12-07 18:18 UTC</text>
+    <text x="952" y="410" text-anchor="end" fill="#574E63" font-size="10.5">sync: 2026-12-08 17:35 UTC</text>
   </g>
 
   <rect x="0.5" y="0.5" width="979" height="431" rx="8" fill="none" stroke="#D4CADF" stroke-width="1" />
